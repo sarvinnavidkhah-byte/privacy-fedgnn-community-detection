@@ -1,0 +1,6 @@
+clients: 2
+rounds: 5
+local_epochs: 20
+lr: 0.01
+noise_std: 0.1
+clip_norm: 1.0

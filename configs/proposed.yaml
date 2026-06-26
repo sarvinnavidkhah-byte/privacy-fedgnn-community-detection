@@ -1,0 +1,8 @@
+clients: 2
+rounds: 5
+local_epochs: 20
+lr: 0.01
+use_alignment: true
+use_vae: true
+use_attention: true
+use_dp: true

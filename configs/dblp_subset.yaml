@@ -1,0 +1,4 @@
+dataset: dblp
+seed: 42
+num_communities: 5
+max_nodes: 1500

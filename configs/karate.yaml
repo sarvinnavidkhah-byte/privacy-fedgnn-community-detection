@@ -1,0 +1,3 @@
+dataset: karate
+seed: 42
+num_communities: 2
